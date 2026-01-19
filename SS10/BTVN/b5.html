@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            display:flex;
+            gap:20px;
+            justify-content:center ;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        body{
+            background-color: #F8F8F8;
+        }
+        .item_1{
+            border-radius: 8px;
+            background-color: white;
+            box-shadow: 2px 2px 2px 2px rgb(194, 194, 193);
+            transition:all 0.3s ease;
+            text-align: center;
+        }
+        img{
+            border-radius: 8px;
+        }
+        .item_1:hover{
+            transform:scale(1.1);
+        }
+        .price{
+            color:#D9AF73;
+        }
+        
+    </style>
+</head>
+<body>
+    <header>
+        <h3 style="text-align: center;" >Món nổi bật hôm nay</h3>
+    </header>
+    <div class="container">
+        
+        <div class="item_1">
+            <img src="https://gofood.vn/upload/r/san-pham/wagyu-uc-2gr/than-noi-wagyu-uc-king-river-mb-6-7-2.jpg" style="height:200px">
+            <br>
+            <b>Grilled Wagyu Beef Tenderloin</b>
+            <br>
+            <div class="price">1.200.000đ</div>
+        </div>
+        <div class="item_1">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5ChpvAWbgf7BRSgKxh7k7F2DsPEY4ya_VnQ&s" style="height:200px">
+            <br>
+            <b>Seared Scallops</b>
+            <br>
+            <div class="price">320.000đ</div>
+        </div>
+        <div class="item_1">
+            <img src="https://tastefullygrace.com/wp-content/uploads/2023/09/Deviled-Eggs-1.jpg" style="height:200px">
+            <br>
+            <b>Truffled Deviled Eggs</b>
+            <br>
+            <div class="price">180.000đ</div>
+        </div>
+        <div class="item_1">
+            <img src="https://www.mainelobsternow.com/cdn/shop/articles/understanding-what-is-lobster-bisque-a-culinary-guide-7114691.jpg?v=1751725072&width=480" style="height:200px">
+            <br>
+            <b>Lobster Bisque</b>
+            <br>
+            <div class="price">420.000đ</div>
+        </div>
+        <div class="item_1">
+            <img src="https://www.maisonvie.vn/wp-content/uploads/2019/10/Pan-seared-Foie-Gras1.jpg" style="height:200px">
+            <br>
+            <b>Pan-Seared Foie Gras</b>
+            <br>
+            <div class="price">580.000đ</div>
+        </div>
+    </div>
+    
+</body>
+</html>
